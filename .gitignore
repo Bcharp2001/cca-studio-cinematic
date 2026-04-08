@@ -1,0 +1,5 @@
+.DS_Store
+*.thumb.jpeg
+brand-card.html
+node_modules/
+.env
